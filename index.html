@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A modern and responsive login page">
+    <title>Login | Welcome Back</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <main class="login-container">
+
+        <!-- Left Side: Welcome Section -->
+        <section class="welcome-section">
+
+            <div class="brand">
+                <div class="brand-icon">N</div>
+                <span>Nova</span>
+            </div>
+
+            <div class="welcome-content">
+                <span class="welcome-tag">WELCOME TO NOVA</span>
+
+                <h1>Your journey<br>
+                    starts <span>here.</span>
+                </h1>
+
+                <p>
+                    Sign in to continue your journey.
+                    Everything you need is just one step away.
+                </p>
+            </div>
+
+            <div class="welcome-footer">
+                <span>© 2026 Nova. All rights reserved.</span>
+                <span>Designed with purpose.</span>
+            </div>
+
+        </section>
+
+
+        <!-- Right Side: Login Form -->
+        <section class="form-section">
+
+            <div class="login-box">
+
+                <div class="form-heading">
+                    <h2>Welcome back 👋</h2>
+                    <p>Please enter your details to sign in.</p>
+                </div>
+
+
+                <!-- Login Form -->
+                <form id="loginForm" novalidate>
+
+                    <!-- Email -->
+                    <div class="input-group">
+                        <label for="email">Email address</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="you@example.com"
+                            autocomplete="email"
+                            required
+                        >
+
+                        <small class="error-message" id="emailError"></small>
+                    </div>
+
+
+                    <!-- Password -->
+                    <div class="input-group">
+
+                        <div class="password-label">
+                            <label for="password">Password</label>
+
+                            <a href="#" class="forgot-password">
+                                Forgot password?
+                            </a>
+                        </div>
+
+                        <div class="password-wrapper">
+
+                            <input
+                                type="password"
+                                id="password"
+                                name="password"
+                                placeholder="Enter your password"
+                                autocomplete="current-password"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                class="toggle-password"
+                                id="togglePassword"
+                                aria-label="Show password"
+                            >
+                                Show
+                            </button>
+
+                        </div>
+
+                        <small class="error-message" id="passwordError"></small>
+
+                    </div>
+
+
+                    <!-- Remember Me -->
+                    <div class="form-options">
+
+                        <label class="remember-me">
+                            <input type="checkbox" id="rememberMe">
+                            <span>Remember me</span>
+                        </label>
+
+                    </div>
+
+
+                    <!-- Submit Button -->
+                    <button type="submit" class="login-button" id="loginButton">
+                        Sign in
+                        <span class="button-arrow">→</span>
+                    </button>
+
+                    <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+
+                </form>
+
+
+                <!-- Divider -->
+                <div class="divider">
+                    <span></span>
+                    <p>OR CONTINUE WITH</p>
+                    <span></span>
+                </div>
+
+
+                <!-- Google Login -->
+                <button type="button" class="google-button" id="googleLogin">
+                    <span class="google-icon">G</span>
+                    Continue with Google
+                </button>
+
+
+                <!-- Signup -->
+                <p class="signup-text">
+                    Don't have an account?
+                    <a href="#" class="signup-link">Create an account</a>
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+
+</body>
+</html>
